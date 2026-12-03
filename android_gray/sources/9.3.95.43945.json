@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "discovered_at": "2026-12-03T17:24:26.2505467Z",
+  "discovery": {
+    "provider": "Public QQ update feed; Tencent signature verified",
+    "endpoint": "https://t.me/s/qq_updatelog",
+    "announcement_url": "https://t.me/qq_updatelog/741"
+  },
+  "apk": {
+    "package_name": "com.tencent.mobileqq",
+    "version_name": "9.3.95",
+    "version_code": 17218,
+    "url": "https://downv6.qq.com/qqweb/QQ_1/android_apk/68b3cd96e7366b0dd9c65002fd6d92ce.apk",
+    "size_byte": 406130568,
+    "sha256": "b87f540ae57ccacecbb1fc67686e9a5ce4917e4830e22ab17998b547439c3498",
+    "sha1": "cdcee319c4b57607fba50b23c693c54f4174ccf2",
+    "md5": "8127d20c2202ea3e718b450e2c51e544",
+    "signer_certificate_sha256": "ea6e97ad6c34f7039a9c6daba732c97d0e098e83ede2b4d52c76eb0184ac7a38"
+  },
+  "extractor": {
+    "name": "MrXiaoM/Eden",
+    "version": "1.0.8",
+    "release_url": "https://github.com/MrXiaoM/Eden/releases/download/1.0.8/Eden-1.0.8.zip",
+    "release_sha256": "88a6851a07464db99ce725178e6802b1eb2dbb9acfd0c58ae1c8d8a891b47160"
+  },
+  "outputs": {
+    "android_phone_sha256": "b8ea5a87ae26fc12c78e16e3ba5ef1437ce6ceed679da62fb2b2b3f3d1ea02b7",
+    "android_pad_sha256": "f013d3d66c9bf34ac8a3714fa72fe29a80d6d020efaaaaa686dda4b2a8b63f0b"
+  },
+  "channel": "gray",
+  "full_version": "9.3.95.43945",
+  "manifest_channel": "GrayOne"
+}
