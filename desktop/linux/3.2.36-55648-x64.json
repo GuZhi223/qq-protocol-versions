@@ -1,0 +1,34 @@
+{
+  "platform": "linux",
+  "architectures": [
+    "x64"
+  ],
+  "version": "3.2.36-55648",
+  "subid": 537410793,
+  "subid_source": "QQAppId/",
+  "qua": "V1_LNX_NQ_3.2.36_55648_GW_B",
+  "qqappid_occurrences": 3,
+  "qua_occurrences": 1,
+  "major_sha256": "f80b61d2649291600a4a3b9011c8cb4e6e0a991988fdd6f460091e4e7bbccad8",
+  "source_sha256": "917ea45a01f5f5d8d611542f83b5b720acf2c2497a4584d3481c55a6216866ed",
+  "source_url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/c937869e/linuxqq_3.2.36-55648_x86_64.rpm",
+  "architecture": "x64",
+  "source_bytes": 191390096,
+  "package_json_sha256": "1d09f3d23db77497ad29182fc6cc3e6ddb274e995cba9cfd939162b82f3dc72b",
+  "official_url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/c937869e/linuxqq_3.2.36-55648_x86_64.rpm",
+  "download_url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/c937869e/linuxqq_3.2.36-55648_x86_64.rpm",
+  "download_source": "user-supplied-tencent-link",
+  "source_path_channel": "beta",
+  "evidence_kind": "package-observed",
+  "verification_status": "package-verified; independent PowerShell verification PASS",
+  "verification": {
+    "qqappid_values": [
+      537410793
+    ],
+    "qua_values": [
+      "V1_LNX_NQ_3.2.36_55648_GW_B"
+    ],
+    "architecture_verified": "x64",
+    "windows_signature": null
+  }
+}

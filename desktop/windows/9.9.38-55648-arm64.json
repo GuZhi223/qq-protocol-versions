@@ -1,0 +1,37 @@
+{
+  "platform": "windows",
+  "architectures": [
+    "arm64"
+  ],
+  "version": "9.9.38-55648",
+  "subid": 537410769,
+  "subid_source": "QQAppId/",
+  "qua": "V1_WIN_NQ_9.9.38_55648_GW_B",
+  "qqappid_occurrences": 3,
+  "qua_occurrences": 1,
+  "major_sha256": "55a640fe4bfb766b3c39dc6667285696a76903c39d7464bcd961d9e39329c572",
+  "source_sha256": "b21e4d9c2ac243a49ab45eea850688ba5583cd2c0dea58b12f3f2e2d829756c0",
+  "source_url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/53bce5f4/QQ9.9.38.55648_arm64.exe",
+  "architecture": "arm64",
+  "source_bytes": 191938728,
+  "package_json_sha256": "2e54abef202cbc88de568928627ae2507cc2a2805e139304053847c59c07e748",
+  "official_url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/53bce5f4/QQ9.9.38.55648_arm64.exe",
+  "download_url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/53bce5f4/QQ9.9.38.55648_arm64.exe",
+  "download_source": "user-supplied-tencent-link",
+  "source_path_channel": "beta",
+  "evidence_kind": "package-observed",
+  "verification_status": "package-verified; independent PowerShell verification PASS",
+  "verification": {
+    "qqappid_values": [
+      537410769
+    ],
+    "qua_values": [
+      "V1_WIN_NQ_9.9.38_55648_GW_B"
+    ],
+    "architecture_verified": "arm64",
+    "windows_signature": {
+      "status": "Valid",
+      "signer": "CN=Tencent Technology (Shenzhen) Company Limited, O=Tencent Technology (Shenzhen) Company Limited, L=Shenzhen, S=Guangdong Province, C=CN, SERIALNUMBER=9144030071526726XG, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.1=Shenzhen, OID.1.3.6.1.4.1.311.60.2.1.2=Guangdong Province, OID.1.3.6.1.4.1.311.60.2.1.3=CN"
+    }
+  }
+}
