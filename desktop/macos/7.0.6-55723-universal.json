@@ -1,0 +1,41 @@
+{
+  "platform": "macos",
+  "architectures": [
+    "arm64",
+    "x64"
+  ],
+  "version": "7.0.6-55723",
+  "subid": 537410832,
+  "subid_source": "QQAppId/",
+  "qua": "V1_MAC_NQ_7.0.6_55723_GW_B",
+  "qqappid_occurrences": 6,
+  "qua_occurrences": 2,
+  "major_sha256": "559f6c598cb7e82bf6ae2cc8050a5a6c546b23c50e48fe73fdcab0eb068ec28a",
+  "source_sha256": "1096150b09fcbfb8866ac41fd918fb40f8023eb201d898287612fd78ca30a138",
+  "source_url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/0c113845/QQ_v7.0.6.55723.dmg",
+  "architecture": "universal",
+  "source_bytes": 490215259,
+  "package_json_sha256": "d9453c48478dffd47438dee0ffca3ec1e7aeadba766e14c2ec87dd4432d78093",
+  "evidence_kind": "package-observed",
+  "download_source": "user-supplied-tencent-link",
+  "source_path_channel": "beta",
+  "official_url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/0c113845/QQ_v7.0.6.55723.dmg",
+  "download_url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/0c113845/QQ_v7.0.6.55723.dmg",
+  "verification": {
+    "platform": "macos",
+    "architecture": "universal",
+    "version": "7.0.6-55723",
+    "subid": 537410832,
+    "source_sha256_verified": "1096150b09fcbfb8866ac41fd918fb40f8023eb201d898287612fd78ca30a138",
+    "source_bytes_verified": 490215259,
+    "qqappid_values": [
+      537410832
+    ],
+    "qua_values": [
+      "V1_MAC_NQ_7.0.6_55723_GW_B"
+    ],
+    "windows_signature": null,
+    "result": "PASS"
+  },
+  "verification_status": "package-verified; independent metadata, architecture and hash checks PASS"
+}
