@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "discovered_at": "2026-12-17T19:51:38.6008859Z",
+  "discovery": {
+    "provider": "Tencent App Store metadata",
+    "endpoint": "https://upage.html5.qq.com/wechat-apkinfo"
+  },
+  "apk": {
+    "package_name": "com.tencent.mobileqq",
+    "version_name": "9.5.0",
+    "version_code": 17430,
+    "url": "https://imtt.dd.qq.com/sjy.40002/sjy.00004/16891/apk/26DD293592CAB1C3DFAC086E2A444D2C.apk?fsname=com.tencent.mobileqq_9.5.0.apk",
+    "size_byte": 409594976,
+    "sha256": "d06888125501b022828e30608679e671b1996372f13704f29cb8aa6ffbc4c733",
+    "sha1": "cf3f9f365aaa4195d1c20ba1bb4b2a6cd1c90edd",
+    "md5": "26dd293592cab1c3dfac086e2a444d2c",
+    "signer_certificate_sha256": "ea6e97ad6c34f7039a9c6daba732c97d0e098e83ede2b4d52c76eb0184ac7a38"
+  },
+  "extractor": {
+    "name": "MrXiaoM/Eden",
+    "version": "1.0.8",
+    "release_url": "https://github.com/MrXiaoM/Eden/releases/download/1.0.8/Eden-1.0.8.zip",
+    "release_sha256": "88a6851a07464db99ce725178e6802b1eb2dbb9acfd0c58ae1c8d8a891b47160"
+  },
+  "outputs": {
+    "android_phone_sha256": "76419433947ff66f54477c649d0d464edc3fd46b93c6db7cd757e96101642ce7",
+    "android_pad_sha256": "f362ef4e3b99db97df4a085a38023388575f0ffc21dd9e6be09d66f4aa5e5d92"
+  }
+}
